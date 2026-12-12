@@ -21,7 +21,7 @@ This project processes two types of datasets with distinct formats:
 For detailed explanation and comparison: `sample_data/README.md`
 
 ## Analysis
-Using data from the past three years, I performed a preliminary analysis to explore customer preferences. Key findings include:
+Using 53,000+ temperature readings from 154 roast batches (January 2021 to June 2023), I performed a preliminary analysis to explore customer preferences. Key findings include:
 - **Roasting Profile Curve**:
 
   ![2021-01-16_Ethopia_Washed_Profile_Curve](Jupyter_Notebooks/Images/2021-01-16_Ethopia_Washed_Profile_Curve.png)
